@@ -1,0 +1,19 @@
+[project]
+name = "reflection-agent"
+version = "0.1.0"
+description = "Reflection agent built with LangGraph"
+readme = "README.md"
+requires-python = ">=3.15"
+dependencies = [
+    "grandalf>=0.8",
+    "langchain>=1.5.0",
+    "langchain-openai>=1.7.4",
+    "langgraph>=1.2.21",
+    "python-dotenv>=1.2.4",
+]
+
+[dependency-groups]
+dev = [
+    "black>=26.10.1",
+    "isort>=9.0.2",
+]
