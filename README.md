@@ -8,6 +8,7 @@ standalone [uv](https://docs.astral.sh/uv/) project in its own folder, with its 
 | Folder | Description |
 | --- | --- |
 | [reflection-agent](reflection-agent/) | Reflection agent that generates output and critiques/improves it in a loop |
+| [ai-agents-in-langgraph](ai-agents-in-langgraph/) | Examples from the *AI Agents in LangGraph* course: a tool-calling research agent with Tavily search, persistence and human-in-the-loop |
 
 ## Running an example
 
@@ -15,7 +16,7 @@ standalone [uv](https://docs.astral.sh/uv/) project in its own folder, with its 
 cd <example-folder>
 uv sync
 cp .env.example .env   # add your API keys
-uv run main.py
+uv run main.py   # ai-agents-in-langgraph: see its README for the scripts
 ```
 
 See each example's README for details.
