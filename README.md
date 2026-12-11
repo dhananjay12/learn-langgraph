@@ -9,6 +9,7 @@ standalone [uv](https://docs.astral.sh/uv/) project in its own folder, with its 
 | --- | --- |
 | [reflection-agent](reflection-agent/) | Reflection agent that generates output and critiques/improves it in a loop |
 | [ai-agents-in-langgraph](ai-agents-in-langgraph/) | Examples from the *AI Agents in LangGraph* course: a tool-calling research agent with Tavily search, persistence and human-in-the-loop |
+| [essay-writer](essay-writer/) | The essay writer from the *AI Agents in LangGraph* course: plan, research, write, critique and revise, with the course's Gradio GUI |
 
 ## Running an example
 

@@ -5,6 +5,9 @@ Jupyter notebooks) and updated for current versions of LangGraph and LangChain. 
 research assistant that answers questions with web search ([Tavily](https://tavily.com)), then add
 persistence and human-in-the-loop to it.
 
+The course's essay writer (plan, research, write, critique, revise, with a Gradio GUI) is in its
+own project: [essay-writer](../essay-writer/).
+
 Each file is a self-contained step that you run on its own with `uv run <file>.py`. All files
 share the same dependencies and `.env`. To add a feature (for example human-in-the-loop), copy the
 previous step to a new file and build on it.
